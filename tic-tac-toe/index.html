@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Professional Tic Tac Toe</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+  <audio id="clickSound" src="assets/sounds/click.mp3"></audio>
+
+  <audio id="winSound" src="assets/sounds/win.mp3"></audio>
+
+  <audio id="drawSound" src="assets/sounds/draw.mp3"></audio>
+
+  <audio id="hoverSound" src="assets/sounds/hover.mp3"></audio>
+
+
+
+  <!-- Confetti Container -->
+  <div class="confetti-container" id="confettiContainer"></div>
+
+  <!-- Winner Modal -->
+
+  <div class="winner-modal" id="winnerModal">
+
+    <div class="winner-box">
+
+      <h1 id="winnerTitle">
+        Player X Wins
+      </h1>
+
+      <button id="playAgainBtn">
+
+        Play Again
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <div class="container">
+
+    <h1 class="title">
+      TIC TAC TOE
+    </h1>
+
+    <div class="score-board">
+
+      <div class="score">
+        <h3>Player X</h3>
+        <span id="scoreX">0</span>
+      </div>
+
+      <div class="score">
+        <h3>Draw</h3>
+        <span id="drawScore">0</span>
+      </div>
+
+      <div class="score">
+        <h3>Player O</h3>
+        <span id="scoreO">0</span>
+      </div>
+
+    </div>
+
+    <div class="game-mode">
+
+      <label>Game Mode</label>
+
+      <select id="gameMode">
+
+        <option value="pvp">
+          Player vs Player
+        </option>
+
+        <option value="easy">
+          Player vs Computer (Easy)
+        </option>
+
+        <option value="medium">
+          Player vs Computer (Medium)
+        </option>
+
+        <option value="hard">
+          Player vs Computer (Hard)
+        </option>
+
+      </select>
+
+    </div>
+
+    <div class="turn">
+      Current Turn :
+      <span id="currentPlayer">
+        X
+      </span>
+    </div>
+
+    <div class="board" id="board">
+
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+
+    </div>
+
+    <div class="buttons">
+
+      <button id="restartBtn">
+        Restart
+      </button>
+
+      <button id="resetBtn">
+        Reset Score
+      </button>
+
+    </div>
+
+    <div class="message" id="message">
+
+    </div>
+
+  </div>
+
+
+  <script src="js/sound.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/game.js"></script>
+
+</body>
+
+</html>

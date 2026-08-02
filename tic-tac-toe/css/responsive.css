@@ -1,0 +1,26 @@
+@media (max-width: 600px) {
+  .board {
+    width: 95vw;
+    height: 95vw;
+
+    gap: 8px;
+
+    padding: 10px;
+  }
+
+  .cell {
+    font-size: 55px;
+  }
+
+  .title {
+    font-size: 30px;
+  }
+
+  .score-board {
+    flex-direction: column;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+}
